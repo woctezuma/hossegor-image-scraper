@@ -15,7 +15,7 @@ repos:
             --select,
             "ALL",
             --ignore,
-            "D,S310,T201",
+            "D,S101,S310,T201",
           ]
       - id: ruff-format
 

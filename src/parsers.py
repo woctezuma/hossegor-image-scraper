@@ -3,12 +3,13 @@ from urllib.request import urlopen
 from bs4 import BeautifulSoup
 
 from src.checkers import is_dummy_url
+from src.config import REQUEST_TIMEOUT
 from src.standards import simplify_url
 
 
 def parse_links(url: str) -> set[str]:
     links = set()
-    with urlopen(url) as response:
+    with urlopen(url, timeout=REQUEST_TIMEOUT) as response:
         soup = BeautifulSoup(response, "html.parser")
         for anchor in soup.find_all("a"):
             link = anchor.get("href")
