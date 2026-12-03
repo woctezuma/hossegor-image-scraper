@@ -3,7 +3,7 @@ from pathlib import Path
 
 
 def save(data: set, fname: str) -> None:
-    with Path(fname).open("w", encoding="utf8 ") as f:
+    with Path(fname).open("w", encoding="utf8") as f:
         json.dump(sorted(data), f, indent=2)
 
 
