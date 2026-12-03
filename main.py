@@ -1,4 +1,4 @@
-from src.worfklows import run_workflow
+from src.workflows import run_workflow
 
 
 def main() -> None:
